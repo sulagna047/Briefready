@@ -3,7 +3,6 @@
 **Vague request in, clear brief out.** Paste a vague client request in English, Hindi or Kannada. BriefReady returns a report that separates what is **Confirmed**, **Unclear** and **Missing**, quotes the client's exact words, and gives five questions written for that request. Nothing is stored. No login is needed.
 
 - Live demo: [ADD: your Vercel link]
-- Final product PDF: [docs/BriefReady_Final_Product.pdf](docs/BriefReady_Final_Product.pdf)
 
 ## Try it in 30 seconds
 1. Open the link and click an example (English, Hindi or Kannada).
