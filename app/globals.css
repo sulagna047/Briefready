@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{background:#f3f4f1;color:#24322c;font-family:system-ui,-apple-system,"Segoe UI","Nirmala UI","Noto Sans Devanagari","Noto Sans Kannada",Roboto,sans-serif}
+@media print{body{background:#fff}tr{break-inside:avoid}}
