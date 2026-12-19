@@ -2,9 +2,6 @@
 
 **Vague request in, clear brief out.** Paste a vague client request in English, Hindi or Kannada. BriefReady returns a report that separates what is **Confirmed**, **Unclear** and **Missing**, quotes the client's exact words, and gives five questions written for that request. Nothing is stored. No login is needed.
 
-- Live demo: [ADD: your Vercel link]
-- Final product PDF: [docs/BriefReady_Final_Product.pdf](docs/BriefReady_Final_Product.pdf)
-
 ## Try it in 30 seconds
 1. Open the link and click an example (English, Hindi or Kannada).
 2. Click **Agree and review**.
@@ -117,15 +114,6 @@ We tested the Round 2 version with 5 users. They reported seven problems (see th
 ## Tools, services and starter code
 Next.js 14, React 18, TypeScript and Tailwind CSS (standard `create-next-app` layout), Zod, tsx for tests, Gemini API, Vercel, GitHub. Any other assistance used is stated in the submission form.
 
-## Team contributions
-| Member | Contribution |
-|---|---|
-| Sulagna Thakur | Backend lead |
-| Ritesh Kumar | Backend |
-| Ruchika Fatehpuria | Design and frontend lead |
-| Aditya Sharma | Design and frontend |
-| Rishav Narayan | ML and evaluation lead |
-| Gargi Mohan | ML; research lead |
 
 ## Privacy note
 Use made-up or anonymised requests only: the free Gemini tier may use what is sent to improve Google products.
